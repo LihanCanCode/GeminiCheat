@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.exe
+*.tmp
+BIT*.tmp
+python_installer.exe

@@ -1,0 +1,4 @@
+google-genai
+pyperclip
+pynput
+python-dotenv
